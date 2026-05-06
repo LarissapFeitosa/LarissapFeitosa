@@ -5,7 +5,9 @@
 
 <p>
 
-    Me chamo Larissa Feitosa da Silva, tenho 32 anos e sou natural do Amazonas-Manaus.Atualmente resido em Porto-Portugal, recém formada em Analise de QA em busca de novos desafios e oportunidades para aprimorar minhas habilidades adquiridas.
+    Me chamo Larissa Feitosa da Silva, tenho 32 anos e sou natural do Amazonas-Manaus.
+    Atualmente resido em Porto-Portugal, recém formada em Analise de QA em busca de novos desafios
+    e oportunidades para aprimorar minhas habilidades adquiridas.
 
  </p>
 
